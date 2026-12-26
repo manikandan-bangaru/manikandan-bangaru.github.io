@@ -1,6 +1,120 @@
 // Author: Magiban Technologies
 export const apps = [
   {
+    id: 'snugtilt',
+    title: 'Snugtilt: Bedtime Puzzle',
+    category: 'Puzzle Games',
+    shortDescription: 'Tilt the toy box and tuck every friend into bed. A cute 3D logic puzzle.',
+    seoKeywords: 'Snugtilt, Bedtime Puzzle, Tilt Puzzle, Logic Puzzle, 3D Puzzle, Bedtime Game',
+    fullDescription: 'Snugtilt is a cute 3D logic puzzle set in a toy box at bedtime. One swipe tilts the box and every friend rolls at once. Tuck each friend into the bed of its own colour. Endless boxes, a daily box, no timers, play offline.',
+    image: 'images/apps/snugtilt.png',
+    feature: 'images/apps/feature/snugtilt.jpg',
+    rating: 'New',
+    downloads: 'New',
+    packageId: 'com.magiban.org.snugtilt',
+    features: ['Tilt The Toy Box', 'Sleepy 3D Friends', 'Daily Box & Endless', 'Play Offline'],
+    links: {
+      play: 'https://play.google.com/store/apps/details?id=com.magiban.org.snugtilt',
+      samsung: '',
+      appstore: ''
+    }
+  },
+  {
+    id: 'peekapurr',
+    title: 'Peekapurr: Cat Rescue Cubes',
+    category: 'Puzzle Games',
+    shortDescription: 'Spin the toy cube, pop matching blocks and free the cute cats inside.',
+    seoKeywords: 'Peekapurr, Cat Rescue Cubes, Cat Game, Block Pop, 3D Cube Puzzle, Rescue Puzzle',
+    fullDescription: 'Peekapurr is a 3D block pop puzzle with a cat in the middle of every cube. Spin the toy cube, pop matching blocks and free the cats of Lantern Harbour before your taps run out.',
+    image: 'images/apps/peekapurr.png',
+    feature: 'images/apps/feature/peekapurr.jpg',
+    rating: 'New',
+    downloads: 'New',
+    packageId: 'com.magiban.org.peekapurr',
+    features: ['Spin & Pop 3D Cubes', 'Rescue Cute Cats', 'Yarn Balls & Golden Fish', 'A Story To Follow'],
+    links: {
+      play: 'https://play.google.com/store/apps/details?id=com.magiban.org.peekapurr',
+      samsung: '',
+      appstore: ''
+    }
+  },
+  {
+    id: 'jelly-chonk',
+    title: 'Jelly Chonk: Slide & Merge',
+    category: 'Puzzle Games',
+    shortDescription: 'Swipe jellies, merge the same colour and dodge the sea. A cute logic puzzle.',
+    seoKeywords: 'Jelly Chonk, Slide & Merge, Merge Puzzle, Slide Puzzle, Jelly Game, Logic Puzzle',
+    fullDescription: 'Jelly Chonk is a cute slide and merge logic puzzle on tiny candy islands. Swipe a jelly and it wobbles off until it bumps into something. Same colours glop into one bigger chonk. Do not slide into the sea!',
+    image: 'images/apps/jelly_chonk.png',
+    feature: 'images/apps/feature/jelly_chonk.jpg',
+    rating: 'New',
+    downloads: 'New',
+    packageId: 'com.magiban.org.jelly.chonk',
+    features: ['Slide & Merge Jellies', 'Six Jellies, Six Moves', 'Move Preview', 'Candy Islands'],
+    links: {
+      play: 'https://play.google.com/store/apps/details?id=com.magiban.org.jelly.chonk',
+      samsung: '',
+      appstore: ''
+    }
+  },
+  {
+    id: 'giggle-chain',
+    title: 'Giggle Chain: Animal Puzzle',
+    category: 'Puzzle Games',
+    shortDescription: 'Make one friend giggle and set off them all. Cute 3D chain reaction puzzle.',
+    seoKeywords: 'Giggle Chain, Animal Puzzle, Chain Reaction, Animal Puzzle, 3D Logic Game',
+    fullDescription: 'Giggle Chain is a cute 3D logic puzzle where one giggle sets off a chain reaction. Turn the animal friends so each one faces the next, press the button and watch the giggle spread until everyone joins in.',
+    image: 'images/apps/giggle_chain.png',
+    feature: 'images/apps/feature/giggle_chain.jpg',
+    rating: 'New',
+    downloads: 'New',
+    packageId: 'com.magiban.org.giggle.chain',
+    features: ['3D Chain Reactions', 'Five Animal Friends', 'Tap To Turn', 'Everyone Joins In'],
+    links: {
+      play: 'https://play.google.com/store/apps/details?id=com.magiban.org.giggle.chain',
+      samsung: '',
+      appstore: ''
+    }
+  },
+  {
+    id: 'burpillar',
+    title: 'Burpillar: Cake Puzzle',
+    category: 'Puzzle Games',
+    shortDescription: 'Feed silly caterpillars a 3D layer cake. They eat, burp and fly away!',
+    seoKeywords: 'Burpillar, Cake Puzzle, Cake Puzzle, Sort Puzzle, Caterpillar Game, Funny Puzzle',
+    fullDescription: 'Burpillar is a funny cake puzzle. Caterpillars queue up, hop onto plates and eat their own flavour off a 3D layer cake. When one is full, it burps and flies away as a butterfly. Eat the whole cake to win.',
+    image: 'images/apps/burpillar.png',
+    feature: 'images/apps/feature/burpillar.jpg',
+    rating: 'New',
+    downloads: 'New',
+    packageId: 'com.magiban.org.burpillar',
+    features: ['3D Layer Cakes', 'A Silly Caterpillar Crew', 'Burps & Butterflies', 'Plan Your Plates'],
+    links: {
+      play: 'https://play.google.com/store/apps/details?id=com.magiban.org.burpillar',
+      samsung: '',
+      appstore: ''
+    }
+  },
+  {
+    id: 'dingomino',
+    title: 'Dingomino: Domino Puzzle',
+    category: 'Puzzle Games',
+    shortDescription: 'Stand the dominoes, flick once and ring every bell. Don\'t wake the cat!',
+    seoKeywords: 'Dingomino, Domino Puzzle, Domino Puzzle, Chain Reaction, 3D Logic Game',
+    fullDescription: 'Dingomino is a 3D domino logic puzzle. Stand your Dingo dominoes on a toy board, flick once and make the chain reaction ring every bell. Every tile matters, and never let one fall on Mittens, the sleeping cat.',
+    image: 'images/apps/dingomino.png',
+    feature: 'images/apps/feature/dingomino.jpg',
+    rating: 'New',
+    downloads: 'New',
+    packageId: 'com.magiban.org.dingomino',
+    features: ['One Flick Chain', 'Six Domino Colours', 'Ring Every Bell', '3 Star Solutions'],
+    links: {
+      play: 'https://play.google.com/store/apps/details?id=com.magiban.org.dingomino',
+      samsung: '',
+      appstore: ''
+    }
+  },
+  {
     id: 'tall-tails',
     title: 'Tall Tails: Cat Logic Puzzle',
     category: 'Puzzle Games',
