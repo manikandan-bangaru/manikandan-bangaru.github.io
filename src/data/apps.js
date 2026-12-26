@@ -1,6 +1,276 @@
 // Author: Magiban Technologies
 export const apps = [
   {
+    id: 'tall-tails',
+    title: 'Tall Tails: Cat Logic Puzzle',
+    category: 'Puzzle Games',
+    shortDescription: 'Logic puzzles with cats: who is honest, who fibs? Offline, no guessing.',
+    seoKeywords: 'Tall Tails, Cat Logic Puzzle, Logic Puzzle Game, Knights And Knaves, Deduction Puzzle, Brain Teaser, Offline Puzzle Game',
+    fullDescription: 'Tall Tails: Cat Logic Puzzle is a charming deduction game set on moonlit rooftops. Each cat makes a claim about who tells the truth and who fibs — read the clues, spot the contradiction, and solve every case with pure logic. No guessing, daily cases, endless puzzles, play offline.',
+    image: 'images/apps/tall_tails.png',
+    rating: 'New',
+    downloads: 'New',
+    packageId: 'com.magiban.org.tall.tails',
+    features: ['Pure Logic Deduction', 'Zero Guessing Required', 'Daily Case & Endless Mode', 'Play Offline'],
+    links: {
+      play: 'https://play.google.com/store/apps/details?id=com.magiban.org.tall.tails',
+      samsung: 'https://galaxystore.samsung.com/detail/com.magiban.org.tall.tails',
+      appstore: ''
+    }
+  },
+  {
+    id: 'twistwise',
+    title: 'Twistwise: Cube Solver & Coach',
+    category: 'Puzzle Games',
+    shortDescription: 'Cube solver with camera: scan a 3x3 or 2x2, learn to solve it, speed timer.',
+    seoKeywords: 'Twistwise, Cube Solver, 3x3 Cube Solver, 2x2 Cube Solver, Camera Cube Scanner, Speedcubing Timer, Learn To Solve Cube',
+    fullDescription: 'Twistwise: Cube Solver & Coach lets you scan your 3x3 or 2x2 cube with the camera, follow clear step-by-step solving moves, learn beginner and speedcubing methods, and track your solves with a built-in timer.',
+    image: 'images/apps/twistwise.png',
+    rating: 'New',
+    downloads: 'New',
+    packageId: 'com.magiban.org.twistwise',
+    features: ['Camera Cube Scanner', 'Step-by-Step 3x3 & 2x2 Solver', 'Guided Coach Lessons', 'Built-In Speed Timer'],
+    links: {
+      play: 'https://play.google.com/store/apps/details?id=com.magiban.org.twistwise',
+      samsung: 'https://galaxystore.samsung.com/detail/com.magiban.org.twistwise',
+      appstore: ''
+    }
+  },
+  {
+    id: 'ballast',
+    title: 'Marble Maze Puzzle: Ballast',
+    category: 'Puzzle Games',
+    shortDescription: 'Marble maze 3D: tilt the maze, roll the ball, turn glass rings. No timer!',
+    seoKeywords: 'Marble Maze, 3D Maze Puzzle, Ball Roll Game, Tilt Maze, Labyrinth 3D, Offline Puzzle Game, No Timer Puzzle',
+    fullDescription: 'Marble Maze Puzzle: Ballast is a tactile 3D tilt-and-roll puzzle. Guide the marble through suspended glass rings and balanced paths with calm precision and zero timers. Play offline.',
+    image: 'images/apps/ballast.png',
+    rating: 'New',
+    downloads: 'New',
+    packageId: 'com.magiban.org.ballast',
+    features: ['3D Tilt & Roll Physics', 'Rotating Glass Rings', 'Calm, No Timers', 'Offline Play'],
+    links: {
+      play: 'https://play.google.com/store/apps/details?id=com.magiban.org.ballast',
+      samsung: 'https://galaxystore.samsung.com/detail/com.magiban.org.ballast',
+      appstore: ''
+    }
+  },
+  {
+    id: 'coin-sort',
+    title: 'Coin Merge: Mint Vault',
+    category: 'Puzzle Games',
+    shortDescription: 'Coin sort and coin merge puzzle: pour coins, press 10 into 1, fill your vault.',
+    seoKeywords: 'Coin Sort, Coin Merge, Sort Puzzle, Merge Puzzle, Vault Game, Relaxing Sorting Game, Offline Puzzle Game',
+    fullDescription: 'Coin Merge: Mint Vault combines satisfying coin sorting with crisp merge progression. Pour matching coins into stacks, press 10 into 1 higher-value coin, and fill your vault. Play offline.',
+    image: 'images/apps/coin_sort.png',
+    rating: 'New',
+    downloads: 'New',
+    packageId: 'com.magiban.org.coin.sort.puzzle',
+    features: ['Pour & Sort Coins', 'Merge 10 Into 1', 'Satisfying Vault Progression', 'Offline Play'],
+    links: {
+      play: 'https://play.google.com/store/apps/details?id=com.magiban.org.coin.sort.puzzle',
+      samsung: 'https://galaxystore.samsung.com/detail/com.magiban.org.coin.sort.puzzle',
+      appstore: ''
+    }
+  },
+  {
+    id: 'linklore',
+    title: 'Linklore: Word Solitaire',
+    category: 'Puzzle Games',
+    shortDescription: 'Word solitaire associations: sort word cards into sets. Offline, no timers.',
+    seoKeywords: 'Linklore, Word Solitaire, Association Puzzle, Word Sorting Game, Card Puzzle, Vocabulary Game, Offline Word Game',
+    fullDescription: 'Linklore: Word Solitaire blends calm solitaire sorting with clever word associations. Group related word cards into matching sets across relaxing, timer-free boards. Play offline.',
+    image: 'images/apps/linklore.png',
+    rating: 'New',
+    downloads: 'New',
+    packageId: 'com.magiban.org.linklore',
+    features: ['Word Association Sets', 'Solitaire-Style Sorting', 'No Timers', 'Offline Play'],
+    links: {
+      play: 'https://play.google.com/store/apps/details?id=com.magiban.org.linklore',
+      samsung: 'https://galaxystore.samsung.com/detail/com.magiban.org.linklore',
+      appstore: ''
+    }
+  },
+  {
+    id: 'snipfold',
+    title: 'Snipfold: Fold & Cut Puzzle',
+    category: 'Puzzle Games',
+    shortDescription: 'Paper folding game: fold, cut and unfold to match the shape. Offline puzzle.',
+    seoKeywords: 'Snipfold, Paper Folding Puzzle, Origami Game, Cut And Unfold, Symmetry Puzzle, Spatial Logic, Offline Puzzle Game',
+    fullDescription: 'Snipfold: Fold & Cut Puzzle is a clever spatial game inspired by paper craft. Fold the sheet, make precise cuts, and unfold to match the target silhouette. Play offline.',
+    image: 'images/apps/snipfold.png',
+    rating: 'New',
+    downloads: 'New',
+    packageId: 'com.magiban.org.snipfold',
+    features: ['Fold, Cut & Unfold', 'Spatial Symmetry Challenges', 'Crisp Paper Feel', 'Offline Play'],
+    links: {
+      play: 'https://play.google.com/store/apps/details?id=com.magiban.org.snipfold',
+      samsung: 'https://galaxystore.samsung.com/detail/com.magiban.org.snipfold',
+      appstore: ''
+    }
+  },
+  {
+    id: 'papergloam',
+    title: 'Papergloam: Shadow Puzzle',
+    category: 'Puzzle Games',
+    shortDescription: 'Shadow matching puzzle: turn paper cutouts until the shadow fits. Offline.',
+    seoKeywords: 'Papergloam, Shadow Puzzle, Silhouette Game, Paper Cutout Puzzle, Rotation Logic, Cozy Puzzle, Offline Game',
+    fullDescription: 'Papergloam: Shadow Puzzle invites you to rotate layered paper cutouts until their cast shadow matches the glowing silhouette. Calm, atmospheric, and playable offline.',
+    image: 'images/apps/papergloam.png',
+    rating: 'New',
+    downloads: 'New',
+    packageId: 'com.magiban.org.papergloam',
+    features: ['Turn Cutouts to Match Shadows', 'Atmospheric Visuals', 'Relaxing Pacing', 'Offline Play'],
+    links: {
+      play: 'https://play.google.com/store/apps/details?id=com.magiban.org.papergloam',
+      samsung: 'https://galaxystore.samsung.com/detail/com.magiban.org.papergloam',
+      appstore: ''
+    }
+  },
+  {
+    id: 'ebbstone',
+    title: 'Ebbstone: Tide Flip Puzzle',
+    category: 'Puzzle Games',
+    shortDescription: 'Flip puzzle on a beach: trap dark stones, beat the tide. Offline logic game.',
+    seoKeywords: 'Ebbstone, Tide Flip Puzzle, Stone Flip Game, Reversi Puzzle, Beach Logic Game, Offline Puzzle Game',
+    fullDescription: 'Ebbstone: Tide Flip Puzzle is a serene coastal logic puzzle. Trap and flip dark stones before the rising tide changes the shore. Play offline.',
+    image: 'images/apps/ebbstone.png',
+    rating: 'New',
+    downloads: 'New',
+    packageId: 'com.magiban.org.ebbstone',
+    features: ['Trap & Flip Logic', 'Rising Tide Mechanics', 'Serene Beach Theme', 'Offline Play'],
+    links: {
+      play: 'https://play.google.com/store/apps/details?id=com.magiban.org.ebbstone',
+      samsung: 'https://galaxystore.samsung.com/detail/com.magiban.org.ebbstone',
+      appstore: ''
+    }
+  },
+  {
+    id: 'pressmark',
+    title: 'Pressmark: Stamp Order Puzzle',
+    category: 'Puzzle Games',
+    shortDescription: 'Stamp puzzle: press ink layers in the right order to match the poster. Offline.',
+    seoKeywords: 'Pressmark, Stamp Puzzle, Layer Order Puzzle, Printmaking Game, Color Layer Logic, Offline Puzzle Game',
+    fullDescription: 'Pressmark: Stamp Order Puzzle challenges you to press ink layers in the exact sequence to recreate each target poster. Tactile, clever, and offline.',
+    image: 'images/apps/pressmark.png',
+    rating: 'New',
+    downloads: 'New',
+    packageId: 'com.magiban.org.pressmark',
+    features: ['Ink Layer Sequencing', 'Handcrafted Poster Targets', 'Smart Logic Challenges', 'Offline Play'],
+    links: {
+      play: 'https://play.google.com/store/apps/details?id=com.magiban.org.pressmark',
+      samsung: 'https://galaxystore.samsung.com/detail/com.magiban.org.pressmark',
+      appstore: ''
+    }
+  },
+  {
+    id: 'peg-parade',
+    title: 'Peg Parade: Clothesline Puzzle',
+    category: 'Puzzle Games',
+    shortDescription: 'Cozy puzzle game offline: hang laundry on the clothesline and beat the wind.',
+    seoKeywords: 'Peg Parade, Clothesline Puzzle, Cozy Puzzle Game, Logic Sorting Game, Relaxing Offline Game',
+    fullDescription: 'Peg Parade: Clothesline Puzzle is a charming, breezy puzzle where you arrange and pin laundry in the right order to keep everything secure against the wind. Play offline.',
+    image: 'images/apps/peg_parade.png',
+    rating: 'New',
+    downloads: 'New',
+    packageId: 'com.magiban.org.peg.parade',
+    features: ['Cozy Clothesline Theme', 'Wind & Order Puzzles', 'Quick Bite-Sized Levels', 'Offline Play'],
+    links: {
+      play: 'https://play.google.com/store/apps/details?id=com.magiban.org.peg.parade',
+      samsung: 'https://galaxystore.samsung.com/detail/com.magiban.org.peg.parade',
+      appstore: ''
+    }
+  },
+  {
+    id: 'soapwing',
+    title: 'Physics Puzzle Game: Soapwing',
+    category: 'Puzzle Games',
+    shortDescription: 'Physics puzzle game offline: blow bubbles, puff and pop to carry bugs home.',
+    seoKeywords: 'Soapwing, Bubble Physics Puzzle, Cute Bug Game, Puff And Pop, Offline Physics Game',
+    fullDescription: 'Physics Puzzle Game: Soapwing is a playful bubble physics adventure. Blow bubbles, puff breezes, and pop at the exact moment to float tiny bugs safely home. Play offline.',
+    image: 'images/apps/soapwing.png',
+    rating: 'New',
+    downloads: 'New',
+    packageId: 'com.magiban.org.soapwing',
+    features: ['Bubble & Breeze Physics', 'Charming Bug Helpers', 'Timing & Strategy', 'Offline Play'],
+    links: {
+      play: 'https://play.google.com/store/apps/details?id=com.magiban.org.soapwing',
+      samsung: 'https://galaxystore.samsung.com/detail/com.magiban.org.soapwing',
+      appstore: ''
+    }
+  },
+  {
+    id: 'swaylark',
+    title: 'Swaylark: Balance Puzzle',
+    category: 'Puzzle Games',
+    shortDescription: 'Balance puzzle game offline: hang weights in order, keep the mobile level.',
+    seoKeywords: 'Swaylark, Balance Puzzle, Hanging Mobile Game, Weight Logic Puzzle, Physics Balance Game, Offline Puzzle',
+    fullDescription: 'Swaylark: Balance Puzzle turns torque and symmetry into a serene brain teaser. Hang weights in the right order to keep the delicate mobile perfectly level. Play offline.',
+    image: 'images/apps/swaylark.png',
+    rating: 'New',
+    downloads: 'New',
+    packageId: 'com.magiban.org.swaylark',
+    features: ['Real Balance Physics', 'Order & Weight Logic', 'Calm Minimalist Design', 'Offline Play'],
+    links: {
+      play: 'https://play.google.com/store/apps/details?id=com.magiban.org.swaylark',
+      samsung: 'https://galaxystore.samsung.com/detail/com.magiban.org.swaylark',
+      appstore: ''
+    }
+  },
+  {
+    id: 'tinefield',
+    title: 'Tinefield: Rake Path Puzzle',
+    category: 'Puzzle Games',
+    shortDescription: 'Zen garden puzzle: rake one line round the rocks. Calm, offline, endless.',
+    seoKeywords: 'Tinefield, Zen Garden Puzzle, Rake Path Game, One Line Puzzle, Relaxing Puzzle, Endless Offline Game',
+    fullDescription: 'Tinefield: Rake Path Puzzle is a peaceful zen garden puzzle. Drag a single continuous rake path cleanly around the rocks across endless handcrafted and generated gardens. Play offline.',
+    image: 'images/apps/tinefield.png',
+    rating: 'New',
+    downloads: 'New',
+    packageId: 'com.magiban.org.tinefield',
+    features: ['One-Line Sand Raking', 'Peaceful Zen Gardens', 'Endless Levels', 'Offline Play'],
+    links: {
+      play: 'https://play.google.com/store/apps/details?id=com.magiban.org.tinefield',
+      samsung: 'https://galaxystore.samsung.com/detail/com.magiban.org.tinefield',
+      appstore: ''
+    }
+  },
+  {
+    id: 'twigsnip',
+    title: 'Twigsnip: Tiny Tree Puzzle',
+    category: 'Puzzle Games',
+    shortDescription: 'Bonsai tree puzzle game: snip and grow a tiny tree into shape. Offline, cozy.',
+    seoKeywords: 'Twigsnip, Bonsai Puzzle Game, Tiny Tree Game, Cozy Pruning Puzzle, Relaxing Offline Game',
+    fullDescription: 'Twigsnip: Tiny Tree Puzzle is a cozy bonsai-pruning puzzle. Snip branches and guide growth until your miniature tree matches the target shape. Play offline.',
+    image: 'images/apps/twigsnip.png',
+    rating: 'New',
+    downloads: 'New',
+    packageId: 'com.magiban.org.twigsnip',
+    features: ['Snip & Shape Bonsai Trees', 'Cozy Garden Aesthetic', 'Tactile Pruning Puzzles', 'Offline Play'],
+    links: {
+      play: 'https://play.google.com/store/apps/details?id=com.magiban.org.twigsnip',
+      samsung: 'https://galaxystore.samsung.com/detail/com.magiban.org.twigsnip',
+      appstore: ''
+    }
+  },
+  {
+    id: 'book-gun-battle',
+    title: 'Book Gun Battle',
+    category: 'Puzzle Games',
+    shortDescription: '2 player notebook game, offline: flip the book, draw stick soldiers and fire.',
+    seoKeywords: 'Book Gun Battle, Notebook Game, 2 Player Offline Game, Stick Soldier Game, Classic Paper Game, Local Multiplayer',
+    fullDescription: 'Book Gun Battle brings the classic school-notebook battle to your phone. Draw stick soldiers, flip the page, and fire offline with 2-player local fun.',
+    image: 'images/apps/book_gun_battle.png',
+    rating: 'New',
+    downloads: 'New',
+    packageId: 'com.magiban.org.book.gun.battle',
+    features: ['Classic Notebook Battle', '2-Player Local Play', 'Draw & Fire Mechanics', 'Play Offline'],
+    links: {
+      play: 'https://play.google.com/store/apps/details?id=com.magiban.org.book.gun.battle',
+      samsung: 'https://galaxystore.samsung.com/detail/com.magiban.org.book.gun.battle',
+      appstore: ''
+    }
+  },
+  {
     id: 'pixel-band',
     title: 'Color Shooter: Pixel Band',
     category: 'Puzzle Games',
@@ -262,7 +532,7 @@ export const apps = [
     features: ['Combos & Fever Mode', 'Endless Journey Levels', 'Daily Puzzle', 'Offline Play'],
     links: {
       play: 'https://play.google.com/store/apps/details?id=com.magiban.org.block.blast',
-      samsung: '',
+      samsung: 'https://galaxystore.samsung.com/detail/com.magiban.org.block.blast',
       appstore: 'https://apps.apple.com/app/id6832052704'
     }
   },
@@ -305,11 +575,11 @@ export const apps = [
   },
   {
     id: 'solo-level-up',
-    title: 'Solo Level Up: Fitness RPG',
+    title: 'Solo Level Up: Leveling System',
     category: 'Health & Fitness',
     shortDescription: 'A fitness RPG workout tracker: clear daily quests, earn XP, level up five stats and track diet, water and streaks.',
-    seoKeywords: 'Solo Level Up, Fitness RPG, Workout Tracker, Gamified Fitness, Daily Quest Workout, Level Up Workout App, Habit Tracker, Workout Rpg, Home Workout, Xp Fitness App, Calorie And Water Tracker',
-    fullDescription: 'Solo Level Up: Fitness RPG transforms your daily fitness routine into an immersive RPG quest system. Complete daily workout quests, gain XP, level up your physical stats, and track real-time health progress with Google Health Connect & Apple HealthKit support.',
+    seoKeywords: 'Solo Level Up, Leveling System, Fitness RPG, Workout Tracker, Gamified Fitness, Daily Quest Workout, Level Up Workout App, Habit Tracker, Workout Rpg, Home Workout, Xp Fitness App, Calorie And Water Tracker',
+    fullDescription: 'Solo Level Up: Leveling System transforms your daily fitness routine into an immersive RPG quest system. Complete daily workout quests, gain XP, level up your physical stats, and track real-time health progress with Google Health Connect & Apple HealthKit support.',
     image: 'images/apps/solo_level_up_v2.webp',
     rating: '5.0',
     downloads: '10,000+',
